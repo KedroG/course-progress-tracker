@@ -1,0 +1,18 @@
+# Course Tracker - requirements
+#
+# Runtime: no third-party packages required.
+# The app uses only the Python standard library (tkinter, json, os, uuid, etc.).
+#
+# Recommended Python version (Windows):
+# Python 3.10+  (3.11/3.12 also fine)
+#
+# Tkinter note:
+# - On Windows, the official python.org installer includes Tkinter by default.
+# - If you use a minimal Python distribution, make sure the "tcl/tk and IDLE"
+#   component is installed.
+
+# ----------------------------
+# Build (optional, for EXE)
+# ----------------------------
+# Install this only when you want to build a Windows .exe:
+pyinstaller>=6.0
